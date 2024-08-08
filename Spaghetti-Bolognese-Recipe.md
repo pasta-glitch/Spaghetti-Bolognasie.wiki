@@ -37,5 +37,5 @@ Drain the spaghetti, reserving a cup of the pasta water.
 If the Bolognese sauce is too thick, add a bit of the reserved pasta water to reach the desired consistency.
 Remove the bay leaf from the sauce.
 Serve the Bolognese sauce over the cooked spaghetti.
-Garnish with fresh basil or parsley, and grated Parmesan cheese if desired.
+Garnish with fresh basil or parsley, and grated [Parmesan](https://fast-pot-meals.blogspot.com/healthy-chicken-parmesan-in-instant-pot) cheese if desired.
 Enjoy your [Spaghetti Bolognese](https://www.bbcgoodfood.com/recipes/best-spaghetti-bolognese-recipe)!
